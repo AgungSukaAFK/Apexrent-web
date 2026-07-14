@@ -5,7 +5,7 @@
 	<meta charset="UTF-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="shortcut icon" href="http://localhost/Apexrent-web/assets/upload/default.png">
+	<link rel="shortcut icon" href="<?= base_url('assets/upload/default.png'); ?>">
 
 	<link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
@@ -137,6 +137,7 @@ $data = $this->Auth_model->getUserby($this->session->userdata('userid'));
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body">
+          <?php if ($data): ?>
           <div class="container">
             <div class="text-center mb-5">
               <a href="#" data-bs-target="#changephoto" data-bs-toggle="modal">
@@ -190,6 +191,7 @@ $data = $this->Auth_model->getUserby($this->session->userdata('userid'));
 
             <p class="text-danger mb-3 mt-4"><i>*Harap Lengkapi Data Pribadi Anda dengan Sebenar-benarnya!</i></p>
           </div>
+          <?php endif; ?>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-default" data-bs-dismiss="modal">Close</button>
@@ -333,7 +335,7 @@ window.addEventListener('mousemove', (e) => {
 					<form action="<?= site_url('auth/changepass'); ?>" method="POST">
 						<div class="mb-3">
 							<label for="exampleInputPassword1" class="form-label">Current Password</label>
-							<input type="hidden" name="email" value="<?= $data->email_user; ?>">
+							<input type="hidden" name="email" value="<?= $data?->email_user; ?>">
 							<input type="password" name="curpassword" class="form-control" id="" placeholder="******">
 
 						</div>
@@ -366,12 +368,12 @@ window.addEventListener('mousemove', (e) => {
 					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
 				</div>
 				<div class="modal-body">
-					<img src="<?= base_url(); ?>./uploads/avatar/<?= $data->img_user; ?>" class="rounded mx-auto d-block" alt="..." height="200px">
+					<img src="<?= base_url(); ?>./uploads/avatar/<?= $data?->img_user; ?>" class="rounded mx-auto d-block" alt="..." height="200px">
 					<div id="status"></div>
 					<form id="uploadfotoform" action="<?= site_url(); ?>auth/uploadfotoAv" method="post" enctype="multipart/form-data">
 						<div class="mb-3">
 							<label for="" class="form-label">Upload Foto</label>
-							<input type="hidden" name="id_user" value="<?= $data->id_user; ?>" id="iduser">
+							<input type="hidden" name="id_user" value="<?= $data?->id_user; ?>" id="iduser">
 							<input type="file" class="form-control" id="uploadfoto" name="img_user">
 						</div>
 						<input type="submit" id="submit" name="submit" value="Save" class="btn btn-primary submit">

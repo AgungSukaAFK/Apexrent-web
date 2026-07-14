@@ -50,7 +50,7 @@ class Muser extends CI_Controller
 	}
 
 	$this->db->from('tb_users');
-	$config['base_url'] = 'http://localhost:80/Apexrent-web/admin/Muser/index/';
+	$config['base_url'] = base_url('admin/Muser/index/');
 	$config['total_rows'] = $this->db->count_all_results();
 	$config['per_page'] = 3;
 

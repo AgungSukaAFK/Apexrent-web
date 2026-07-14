@@ -62,6 +62,7 @@
                                 <input class="btn btn-primary d-grid w-100" type="submit" value="Login" name="login">
                             </div>
                         </form>
+                        <p class="text-center">login sebagai user? <a href="<?= site_url('auth'); ?>">klik disini</a></p>
                     </div>
                 </div>
             </div>

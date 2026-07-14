@@ -1,6 +1,6 @@
 
 <head>
-    <link rel="shortcut icon" href="http://localhost/Apexrent-web/assets/upload/apex.png">
+    <link rel="shortcut icon" href="<?= base_url('assets/upload/apex.png'); ?>">
 </head>
   <header class="header">
 

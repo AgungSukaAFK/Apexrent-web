@@ -428,7 +428,7 @@ class Auth extends CI_Controller
 	public function admlogout()
 	{
 		$this->session->sess_destroy();
-		redirect('admin');
+		redirect('page');
 	}
 
 

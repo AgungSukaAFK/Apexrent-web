@@ -35,7 +35,7 @@ class Kategori extends CI_Controller
         $this->db->like('nm_kat', $keyword);
         $this->db->from('tb_kategori');
 
-        $config['base_url'] = 'http://localhost:80/Apexrent-web/admin/Kategori/index/';
+        $config['base_url'] = base_url('admin/Kategori/index/');
         $config['total_rows'] = $this->db->count_all_results();
         $config['per_page'] = 5;
 

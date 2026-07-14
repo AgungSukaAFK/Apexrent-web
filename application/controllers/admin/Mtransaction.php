@@ -51,7 +51,7 @@ class Mtransaction extends CI_Controller
 		$this->db->join('tb_users', 'tb_transaksi.id_user = tb_users.id_user');
 		$this->db->join('tb_sewa', 'tb_transaksi.id_sewa = tb_sewa.id_sewa');
 
-		$config['base_url'] = 'http://localhost:80/Apexrent-web/admin/Mtransaction/index/';
+		$config['base_url'] = base_url('admin/Mtransaction/index/');
 		$config['total_rows'] = $this->db->count_all_results();
 		$config['per_page'] = 5;
 
@@ -84,7 +84,7 @@ class Mtransaction extends CI_Controller
 		$this->db->from('tb_sewa');
 		$this->db->join('tb_users', 'tb_sewa.id_user = tb_users.id_user');
 
-		$config['base_url'] = 'http://localhost:80/Apexrent-web/admin/Mtransaction/sewa/';
+		$config['base_url'] = base_url('admin/Mtransaction/sewa/');
 		$config['total_rows'] = $this->db->count_all_results();
 		$config['per_page'] = 5;
 
@@ -210,7 +210,7 @@ class Mtransaction extends CI_Controller
 		$this->db->join('tb_users', 'tb_transaksi.id_user = tb_users.id_user');
 		$this->db->join('tb_sewa', 'tb_transaksi.id_sewa = tb_sewa.id_sewa');
 
-		$config['base_url'] = 'http://localhost:80/Apexrent-web/admin/Mtransaction/pendapatan/';
+		$config['base_url'] = base_url('admin/Mtransaction/pendapatan/');
 		$config['total_rows'] = $this->db->count_all_results();
 		$config['per_page'] = 5;
 

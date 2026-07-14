@@ -70,6 +70,7 @@
             </form> -->
             <p class="p2" data-bs-toggle="modal" data-bs-target="#forgotpass" data-bs-whatever="@mdo">lupa password? <a href="#">klik disini</a></p>
             <p class="p2">tidak memiliki akun? <a href="<?= site_url('auth/register'); ?>">daftar</a></p>
+            <p class="p2">login sebagai admin? <a href="<?= site_url('auth/auth_admin'); ?>">klik disini</a></p>
         </div>
     </section>
 
